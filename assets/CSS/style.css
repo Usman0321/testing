@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&display=swap');
+@font-face {
+    font-family: poppins;
+    src: url(../Fonts/Poppins-Regular.woff2);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: poppins;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+}
+body{
+    background:url(../images/background.png);
+    overflow: hidden;
+}
+:root{
+    --main-txt-col : #FEFCFA;
+    --head-txt-col : #FF4A4A;
+}
+.wrapper{
+    height:100dvh;
+    width: 80%;
+    color: var(--main-txt-col);
+    margin: auto;
+    position: relative;
+}
+header > h1{
+    font-size: 50px;
+    font-family: 'Bree Serif', serif;
+}
+main{
+    position: absolute;
+    top: 50%;
+    translate:0% -50%;
+}
+.countdown_box > p{
+    font-size: 18px;
+}
+.countdown_box > h2{
+    font-size:50px;
+    color: var(--head-txt-col);
+}
+h2 > span{
+    font-weight: bolder;
+    font-family: cursive;
+    color: var(--main-txt-col);
+}
+.timer{
+    display: flex;
+}
+.timer div{
+    flex-basis: 100px;
+}
+.timer div p{
+    font-size: 40px;
+    margin-bottom:10px ;
+}
+button{
+    margin-top:20px ;
+    background: transparent;
+    padding: 10px 20px;
+    color: var(--main-txt-col);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+button img{
+    width: 20px;
+}
+.rocket{
+    width: 250px;
+    position: absolute;
+    bottom: 0;
+    right: 10%;
+    animation: launch 4s linear infinite;
+}
+@keyframes launch{
+    0%{
+        bottom: 0;
+        opacity: 0;
+    }
+    100%{
+        bottom:  105%;
+        opacity: 1;
+    }
+}
